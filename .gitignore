@@ -1,0 +1,47 @@
+# Binaries and intermediate files
+/target/
+**/*.rs.bk
+
+# Cargo package manager files
+**/Cargo.lock
+/.cargo/
+
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Backup files
+*~
+*.bak
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Byebug (Ruby)
+.byebug_history
+
+# Rustup
+rustup/
+
+# Tests output
+/tests/output/
+
+# Git specific
+.git/
+
+# Optional: if using dotenv
+.env
+.env.*
+
+# Optional: compiled documentation
+/target/doc/
